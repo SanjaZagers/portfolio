@@ -1,0 +1,605 @@
+:root {
+    --mainColorGrey: #30343F;
+    --mainColor-Lightpink: #FFD9DA;
+    --mainColorDarkPink: #EA638C;
+    --mainColorRed: #89023E;
+    --mainColor-white: #fffdf6;
+    --mainColor-black: #1B2021;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@200;400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    background-color: var(--mainBackground-color);
+    color: var(--mainColor-white);
+}
+
+a {
+    text-decoration: none;
+    background-color: transparent;
+}
+
+/* Header */
+.header {
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+}
+
+.nav-logo {
+    left: 0.9rem;
+    position: absolute;
+    width: 1.9rem;
+}
+
+li {
+    list-style: none;
+    display: inline-block;
+}
+
+li a {
+    position: relative;
+}
+
+li a::after {
+    content: '';
+    width: 0;
+    height: 2px;
+    background: var(--mainColor-white);
+    display: block;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: width 0.5s;
+}
+
+li a:hover::after {
+    width: 100%;
+}
+
+.nav-item a:hover {
+    color: var(--mainColorDarkPink);
+}
+
+.navbar {
+    width: 100%;
+    min-height: 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    top: 0;
+    position: fixed;
+    z-index: 999;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.5rem;
+    gap: 3rem;
+}
+
+.nav-link {
+    transition: 0.7s ease;
+}
+
+.hamburger1 {
+    display: none;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.bar {
+    display: block;
+    width: 1.5rem;
+    height: 0.2rem;
+    margin: 5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background-color: #fff;
+}
+
+nav img {
+    width: 2rem;
+    left: 1.25rem;
+}
+
+
+/* body */
+body {
+    font-family: 'Titillium Web', sans-serif;
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+.name-container {
+    position: relative;
+    background-image: url("images/Pink-gradient.png");
+    background-position: center;
+    background-size: cover;
+    justify-content: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.textContainer {
+    position: relative;
+    flex-direction: row;
+    background-color: transparent;
+    font-size: 3rem;
+    margin-left: 10px;
+}
+
+#text-rotator-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Center align the text */
+    justify-content: center;
+    /* Center align the text */
+    margin-top: 20px;
+    /* Adjust as needed */
+}
+
+.hover-effect:hover {
+    background: linear-gradient(#ff97ad, #fffdf6, #ff97ad);
+    transition: 0.6s ease-in-out;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+h1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    margin-top: 5%;
+    font-size: 8rem;
+    display: flex;
+    margin-left: 10px;
+    background-color: transparent;
+}
+
+h2 {
+    margin-top: 5%;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+
+h3 {
+    margin-top: 5%;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.825rem;
+}
+
+h4 {
+    margin-top: 5%;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+}
+
+
+/* Informatie Sanja */
+.introduction {
+    margin-top: .625rem;
+    font-size: 2.5rem;
+    margin-left: 5%;
+    max-width: 100%;
+    text-align: center;
+}
+
+.wie-inform {
+    justify-content: left;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.wie-informatie {
+    margin-top: .625rem;
+    font-size: 2.5rem;
+    display: flex;
+    flex-direction: row;
+    margin-left: 5%;
+    justify-content: center;
+    align-items: center;
+}
+
+.wie-foto img {
+    max-width: 20rem;
+    margin-left: 5%;
+}
+
+.wie-foto img:hover {
+    filter: grayscale(10);
+}
+
+.wie-informatie p {
+    font-size: 1.5rem;
+    margin-top: .9375rem;
+    width: 40.375rem;
+}
+
+
+/* Projecten */
+.portfolio {
+    margin-top: 5%;
+}
+
+.grid,
+.grid1,
+.grid2 {
+    display: flex;
+    justify-content: space-evenly;
+    width: 80%;
+    height: 20rem;
+    margin-left: 5%;
+    margin-bottom: 3%;
+}
+
+.grid-block img {
+    width: 100%;
+    position: relative;
+    border-radius: 2%;
+    transition: transform .5s ease-in-out;
+}
+
+.grid-item {
+    width: 33%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    max-height: 25rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.grid-item:hover img {
+    transform: scale(0.9, 0.9);
+}
+
+.grid-block p {
+    text-align: center;
+    color: #fff;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    padding: 3%;
+    font-size: 1.25rem;
+}
+
+.grid-block {
+    width: 100%;
+    z-index: 3;
+}
+
+.reveal {
+    position: relative;
+    transform: translateY(150px);
+    opacity: 0;
+    transition: all 1s ease;
+}
+
+.reveal.active {
+    transform: translateY(0px);
+    opacity: 1;
+}
+
+
+/* indivual projects */
+.projects {
+    padding: 5%;
+}
+
+.image-gallery {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 5%;
+}
+
+.images {
+    max-width: 50%;
+}
+
+.image-gallery img {
+    display: flex;
+    flex-direction: column;
+    margin: 5%;
+    filter: grayscale(10);
+    transition: 0.1s ease-in-out;
+    max-width: 100%;
+    margin: 0.3125rem;
+}
+
+.image-gallery img:hover {
+    filter: grayscale(0);
+}
+
+.mobile {
+    display: flex;
+    flex-direction: row;
+    width: 50%;
+}
+
+.gallery-text {
+    align-self: flex-start;
+    max-width: 20%;
+    margin-right: 10%;
+}
+
+.gallery-text p {
+    font-size: large;
+}
+
+.tools {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.tools img {
+    max-height: 40px;
+}
+
+
+/* Socials */
+
+.socials {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 5%;
+}
+
+.links-align {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5%;
+}
+
+
+.social-links {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.25rem;
+    cursor: pointer;
+    margin: 5%;
+}
+
+.social-links img {
+    max-width: 1.825rem;
+    filter: grayscale(10);
+    margin: 5%;
+}
+
+
+.social-links img:hover {
+    filter: grayscale(0);
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Footer */
+
+footer img {
+    max-width: 1%;
+}
+
+/* Small screens */
+/* navigation menu */
+@media (max-width: 768px) {
+    .hamburger1 {
+        display: block;
+
+    }
+
+    .hamburger1.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger1.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .hamburger1.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    .nav-menu {
+        position: fixed;
+        left: 100%;
+        display: none;
+        top: 70px;
+        gap: 0;
+        flex-direction: column;
+        width: 40%;
+        transition: 0.3s;
+        /* margin-left: 1%; */
+    }
+
+    .nav-item {
+        margin: 8px 0;
+        width: 100%;
+        margin-left: 1%;
+    }
+
+    .nav-menu.active {
+        left: 0;
+        display: block;
+    }
+
+    .header {
+        width: 100%;
+        position: fixed;
+    }
+
+    .custom-cursor,
+    .delayed-cursor,
+    .delayed-cursor {
+        display: none;
+    }
+}
+
+
+/* index */
+@media (max-width: 768px) {
+
+    h1,
+    h2 {
+        position: inherit;
+        margin-top: 5%;
+        width: 80%;
+        left: 1%;
+        font-size: 5rem;
+    }
+
+    h2 {
+        position: inherit;
+        margin-top: 5%;
+        font-size: 4rem;
+    }
+
+    .name-container {
+        width: 100%;
+
+    }
+
+    .introduction {
+        margin: 10%;
+    }
+
+    .wie-inform,
+    .wie-foto img,
+    .wie-informatie,
+    .wie-informatie p {
+        width: 95%;
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        margin-left: 1%;
+    }
+
+    .grid,
+    .grid1,
+    .grid2,
+    .grid-item,
+    .grid-item img,
+    .grid-block p {
+        width: 95%;
+        display: flex;
+        flex-direction: column;
+        margin: 1%;
+        height: auto;
+    }
+
+    .grid-block p {
+        padding: 0;
+    }
+
+}
+
+
+/* projecten */
+@media (max-width: 768px) {
+
+    .image-gallery,
+    .gallery-text {
+        max-width: 95%;
+        display: flex;
+        flex-direction: column;
+        margin: 1%;
+    }
+
+    .gallery-text a {
+        display: none;
+    }
+
+    .image-gallery img,
+    .images {
+        max-width: 100%;
+        filter: grayscale(0);
+    }
+
+    .mobile img {
+        max-width: 90%;
+    }
+
+    .tools {
+        display: flex;
+        flex-direction: row;
+    }
+
+    h3,
+    h4 {
+        position: inherit;
+        margin-top: 5%;
+        width: 100%;
+        left: 5%;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+/* projecten */
+@media (max-width: 768px) {
+    .social-links img {
+        filter: grayscale(0);
+    }
+
+}
+
+/* Custom cursor */
+.custom-cursor,
+.delayed-cursor {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: var(--mainColorDarkPink);
+    transform: translate(-50%, -50%);
+    transition: transform 0.1s ease-out;
+    pointer-events: none;
+    z-index: 1001;
+}
+
+.delayed-cursor {
+    z-index: 1;
+    opacity: 0.5;
+    width: 50px;
+    height: 50px;
+    border: solid #FFCAD5;
+    background-color: transparent;
+    z-index: 1001;
+}
