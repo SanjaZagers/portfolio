@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,91 +14,84 @@
     <meta property="og:alt" content="Sanja Zagers @ sanjazagers.com: web development, design, UX">
 
     <link rel="stylesheet" href="stylesheet.css"> 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="icon" type="image/x-icon" href="images/logoSanja_Z.png">
-    <script defer src="script.js"></script>    
-    <title>Sanja Zagers</title>
+       <script defer src="./js/customCursor.js"></script>
+       <script defer src="./js/script.js"></script>
+       <script src="js/Flip.min.js"> </script>
+  <title>Klooigeld</title>
+
+  <link rel="stylesheet" href="stylesheet.css" />
+  <link rel="icon" type="image/x-icon" href="images/logoSanja_Z.png" />
+  <script defer src="./js/customCursor.js"></script>
+  <script defer src="./js/script.js"></script>
+  <script src="js/gsap.min.js"></script>
+  <script src="js/Flip.min.js"></script>
+  <script src="js/main.js"></script>
 </head>
+
 <body>
-<!----Navbar-->
-<header>
+  <div class="custom-cursor"></div>
+  <div class="delayed-cursor"></div>
+
+  <header>
     <nav class="navbar">
-        <a href="index.html"><img src="images/logoSanja_Z.png" alt="logo Sanja Zagers"> </a>
-        <div class="hamburger1">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-        <ul class="nav-menu">
-            <li class="nav-item">
-                <a href="index.html" class="nav-link">Home</a>
-            </li>
-            <li class="nav-item">
-                <a href="index.html#wie-info" class="nav-link">Voorstellen</a>
-            </li>
-            <li class="nav-item">
-                <a href="index.html#porto" class="nav-link">Projecten</a>
-            </li>
-            <li class="nav-item">
-                <a href="#foot" class="nav-link">Contact informatie</a>
-            </li>
-        </ul>
+      <a href="index.html"><img src="images/logoSanja_Z.png" alt="logo Sanja Zagers" /></a>
+      <div class="hamburger1">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html">home</a></li>
+       <a href="index.html#porto" class="nav-link">projecten</a>
+        <li><a href="#foot">contact</a></li>
+      </ul>
     </nav>
-</header>
+  </header>
 
-<div class="projects"> 
+  <!-- projectcontent -->
+  <section class="projects">
     <div class="description">
-       <h3>Specialisatie "Smart Mobile"</h3>
-        <p>
-            Voor mijn Specialisatie heb ik gekozen voor Smart Mobile. Hiervoor heb ik met mijn projectgroep gewerkt aan het ontwikkelen van een 
-            applicatie voor studenten van Fontys. Zij hebben Klooigeld opgezet, een concept dat jongeren zich meer bewust maakt van de gevolgen van
-            financien. 
-        </p>
-<h4>Gereedschap</h4>
-        <div class="tools">
-            <img src="images/swift_logo.svg"alt="logo SWIFT">
-            <img src="images/firebase_logo.png" alt="logo Firebase">
-        </div>
-         <div class="tools">
-            <img src="images/photoshop_logo.png" alt="logo photoshop">
-            <img src="images/figma_logo.png" alt="logo Figma"> 
-     </div>
-     </div>
+      <h3>Specialisatie “Smart Mobile – Klooigeld”</h3>
+      <p>
+        Voor mijn specialisatie heb ik gekozen voor Smart Mobile. Hiervoor heb ik met mijn projectgroep gewerkt aan het ontwikkelen van een applicatie voor studenten van Fontys. 
+        Zij hebben Klooigeld opgezet, een concept dat jongeren zich meer bewust maakt van de gevolgen van hun financiën.
+      </p>
 
-<div class="image-content">
-  <div class="image-container">
-    <div class="images">
-      <div class="product product-1" data-grid="img-1"></div>
-      <div class="product product-2" data-grid="img-2"></div>
-      <div class="product product-3" data-grid="img-3"></div>
-      <div class="product product-4" data-grid="img-4"></div>
+      <h4>Gereedschap</h4>
+      <div class="tools">
+        <img src="images/swift_logo.svg" alt="Swift logo" />
+        <img src="images/firebase_logo.png" alt="Firebase logo" />
+        <img src="images/figma_logo.png" alt="Figma logo" />
+      </div>
+    </div>
+
+    <div class="image-content">
+      <div class="image-container">
+        <div class="images">
+          <div class="product product-1" data-grid="img-1" style="background-image:url('images/Klooigeld-Icon.png')"></div>
+          <div class="product product-2" data-grid="img-2" style="background-image:url('images/klooigeld_menu.png')"></div>
+          <div class="product product-3" data-grid="img-3" style="background-image:url('images/klooigeld_games.png')"></div>
+          <div class="product product-4" data-grid="img-4" style="background-image:url('images/klooigeld_question.png')"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="foot" class="socials">
+    <h2>Contact informatie</h2>
+    <a href="mailto:info@sanjazagers.com">Verzend een Email</a>
+    <p><a href="https://www.linkedin.com/in/sanjazagers">Of stuur een berichtje op LinkedIn</a></p>
+    <div class="links-align">
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/sanjazagers/" target="_blank"><img src="images/LinkedIn_icon.png" alt="LinkedIn logo" /></a>
+        <a href="https://github.com/SanjaZagers" target="_blank"><img src="images/github_icon.png" alt="GitHub logo" /></a>
+        <a href="images/CV_Sanja_2023.pdf" target="_blank"><img src="images/cvPink.png" alt="CV logo" /></a>
+      </div>
     </div>
   </div>
-</div>
-</div>
 
-  <script src="./js/gsap.min.js"></script>
-<script src="js/Flip.min.js"> </script>
-<script src="/Flip.js"> </script>
-<script src="/js/script.js"> </script>
-
-<!---Contact informatie-->
-<div id="foot" class="socials">  
-    <h2>Contact informatie</h2> 
-    <a href="mailto: info@sanjazagers.com" >Verzend een Email</a>
-    <p><a href="https://www.linkedin.com/in/sanjazagers">Of stuur een berichtje op LinkedIn</a></p>
-   <div class="links-align">
-    <div class="social-links">
-        <a href="https://www.linkedin.com/in/sanjazagers/" 
-            target=”_blank”>  <img src="images/LinkedIn_icon.png" alt="logo LinkedIn">  </a>
-            <a href="https://github.com/SanjaZagers" 
-            target=”_blank”> <img src="images/github_icon.png" alt="logo Github"> </a>
-            <a href="images/CV_Sanja_2023.pdf" 
-            target=”_blank”> <img src="images/cvPink.png" alt="logo CV"> </a>
-      </div>
-    </div> 
-</div>
-
-<footer>Copyright 2025 <img src="images/copyright_logo.png" alt="copyright"> </footer>
+  <footer>Copyright 2025 <img src="images/copyright_logo.png" alt="copyright"></footer>
 </body>
+</html>

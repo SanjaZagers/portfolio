@@ -57,3 +57,40 @@ function changeGrid(el) {
         ease: "power1.inOut"
     });
 }
+
+if (window.location.pathname.includes("klooigeld.html")) {
+    gsap.from(".description", { y: 50, opacity: 0, duration: 1 });
+}
+
+gsap.from(".navbar", {
+    y: -50,
+    opacity: 0,
+    duration: 1.2,
+    ease: "power3.out"
+});
+
+document.querySelectorAll(".grid-item").forEach(item => {
+    item.addEventListener("mouseenter", () => {
+        gsap.to(item, { scale: 1.05, duration: 0.3, ease: "power1.out" });
+    });
+    item.addEventListener("mouseleave", () => {
+        gsap.to(item, { scale: 1, duration: 0.3, ease: "power1.in" });
+    });
+});
+
+gsap.from(".name-container h1", {
+    y: 80,
+    opacity: 0,
+    duration: 1.5,
+    ease: "power3.out"
+});
+
+gsap.to(".image-content", {
+    yPercent: -10,
+    scrollTrigger: {
+        trigger: ".projects",
+        start: "top bottom",
+        end: "bottom top",
+        scrub: true
+    }
+});
