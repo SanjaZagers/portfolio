@@ -1,0 +1,9 @@
+gsap.registerPlugin(ScrollToPlugin);
+
+document.querySelectorAll("nav a").forEach(link => {
+  link.addEventListener("click", e => {
+    e.preventDefault();
+    const target = e.target.getAttribute("href");
+    gsap.to(window, { duration: 1, scrollTo: target });
+  });
+});

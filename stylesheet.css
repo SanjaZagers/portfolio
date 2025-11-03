@@ -9,13 +9,14 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@200;400&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 * {
     box-sizing: border-box;
     margin: 0px;
     padding: 0px;
-    background-color: var(--mainBackground-color);
+    background-color: var(--mainColor-black);
     color: var(--mainColor-white);
 }
 
@@ -84,6 +85,8 @@ li a:hover::after {
     align-items: center;
     font-size: 1.5rem;
     gap: 3rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 100;
 }
 
 .nav-link {
@@ -114,7 +117,7 @@ nav img {
 
 /* body */
 body {
-    font-family: 'Titillium Web', sans-serif;
+    font-family: 'Poppins', sans-serif;
     /* display: flex; */
     align-items: center;
     justify-content: center;
@@ -161,25 +164,27 @@ body {
 }
 
 h1 {
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Bodoni Moda', serif;
     font-weight: 700;
     margin-top: 5%;
     font-size: 8rem;
     display: flex;
-    margin-left: 10px;
     background-color: transparent;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: -8px;
 }
 
 h2 {
     margin-top: 5%;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Poppins', sans-serif;
     font-weight: 700;
     font-size: 2.5rem;
 }
 
 h3 {
     margin-top: 5%;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Poppins', sans-serif;
     font-weight: 700;
     display: flex;
     justify-content: center;
@@ -189,7 +194,7 @@ h3 {
 
 h4 {
     margin-top: 5%;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Poppins', sans-serif;
     font-weight: 700;
     display: flex;
     justify-content: center;
@@ -199,7 +204,7 @@ h4 {
 
 
 /* Informatie Sanja */
-.introduction {
+/* .introduction {
     margin-top: .625rem;
     font-size: 2.5rem;
     margin-left: 5%;
@@ -239,7 +244,7 @@ h4 {
     font-size: 1.5rem;
     margin-top: .9375rem;
     width: 40.375rem;
-}
+} */
 
 
 /* Projecten */
@@ -311,61 +316,133 @@ h4 {
 
 /* indivual projects */
 .projects {
-    padding: 5%;
-}
-
-.image-gallery {
     display: flex;
     flex-direction: row;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
+    gap: 4rem;
     width: 100%;
     padding: 5%;
+    box-sizing: border-box;
+    flex-wrap: wrap;
 }
 
+.description {
+    flex: 1 1 40%;
+    max-width: 500px;
+    border-top: 1px solid #e3dddd;
+    padding-top: 1rem;
+}
+
+.image-content {
+    flex: 1 1 50%;
+    max-width: 600px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container::before,
+.image-container::after {
+    display: none !important;
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+}
+
+/* Grid voor de afbeeldingen */
 .images {
-    max-width: 50%;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 8px;
+    grid-template-areas:
+        "img-1 img-1 img-1"
+        "img-1 img-1 img-1"
+        "img-1 img-1 img-1"
+        "img-2 img-3 img-4";
 }
 
-.image-gallery img {
-    display: flex;
-    flex-direction: column;
-    margin: 5%;
-    filter: grayscale(10);
-    transition: 0.1s ease-in-out;
-    max-width: 100%;
-    margin: 0.3125rem;
+/* Productstijlen */
+.product {
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    border: 1px dashed #fffce1;
+    will-change: transform;
 }
 
-.image-gallery img:hover {
-    filter: grayscale(0);
+/* Correcties voor grid areas */
+.product[data-grid="img-1"] {
+    grid-area: img-1;
 }
 
-.mobile {
-    display: flex;
-    flex-direction: row;
-    width: 50%;
+.product[data-grid="img-2"] {
+    grid-area: img-2;
 }
 
-.gallery-text {
-    align-self: flex-start;
-    max-width: 20%;
-    margin-right: 10%;
+.product[data-grid="img-3"] {
+    grid-area: img-3;
 }
 
-.gallery-text p {
-    font-size: large;
+.product[data-grid="img-4"] {
+    grid-area: img-4;
+}
+
+.product-1 {
+    background-image: url("https://assets.codepen.io/16327/ui-flair-1.png");
+}
+
+.product-2 {
+    background-image: url("https://assets.codepen.io/16327/ui-flair-2.png");
+}
+
+.product-3 {
+    background-image: url("https://assets.codepen.io/16327/ui-flair-3.png");
+}
+
+.product-4 {
+    background-image: url("https://assets.codepen.io/16327/ui-flair-4.png");
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+    .projects {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .description,
+    .image-content {
+        max-width: 90%;
+    }
+
+    .image-container {
+        aspect-ratio: 1 / 1;
+    }
 }
 
 .tools {
     display: flex;
     justify-content: space-evenly;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
 }
 
 .tools img {
     max-height: 40px;
 }
+
 
 
 /* Socials */
