@@ -1,9 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Sanja Zagers">
+<meta name="author" content="Sanja Zagers">
     <meta name="description" content="I&#39;m a webdeveloper. This is my portfolio.">
     <meta name="keywords" content="HTML, CSS, JavaScript">
     <meta property="og:title" content="Sanja Zagers">
@@ -12,24 +10,19 @@
     <meta property="og:description" content="I&#39;m a webdeveloper. This is my portfolio.">
     <meta property="og:image" content="">
     <meta property="og:alt" content="Sanja Zagers @ sanjazagers.com: web development, design, UX">
-
     <link rel="stylesheet" href="stylesheet.css"> 
     <link rel="icon" type="image/x-icon" href="images/logoSanja_Z.png">
-       <script defer src="./js/customCursor.js"></script>
-       <script defer src="./js/script.js"></script>
-       <script src="js/Flip.min.js"> </script>
-    <title>Sanja Zagers</title>
+       <script  src="/js/customCursor.js"></script>
+       <script src="js/gsap.min.js"></script>
+       <!-- <script src="js/scrollTrigger.js"> </script> -->
+             <script src="/js/script.js"></script>
+          <title>Sanja Zagers</title>
 </head>
-
 <body>
     <div class="custom-cursor"></div>
     <div class="delayed-cursor"></div>
 
-    <div class="name-container">
-        <h1>Sanja Zagers</h1>
-    </div>
-
-    <!----Navbar-->
+ <!----Navbar-->
 <header>
     <nav class="navbar">
         <a href="index.html"><img src="images/logoSanja_Z.png" alt="logo Sanja Zagers"> </a>
@@ -52,63 +45,60 @@
     </nav>
 </header>
 
-<div class="projecten" id="porto">
-    <h3 class="hover-effect">Projecten</h3></div>
-    
-    <div class="grid reveal"> 
-<div class="grid">
-  <div class="grid-item">
-    <div class="grid-block">
-      <a href="klooigeld.html">
-        <img src="images/Klooigeld-Icon.png" alt="Logo Klooigeld">
-        <p>Specialisatie App development</p>
-      </a>
-    </div>
+<section id="home" class="hero">
+  <h1>Hi, ik ben Sanja Zagers</h1>
+  <p>Webdeveloper met passie voor design en animaties</p>
+</section>
+
+<section id="about" class="section">
+  <h2>Over mij</h2>
+  <div class="content">
+    <img src="images/sanja_gezicht.png" alt="Sanja Zagers">
+    <p>Ik ben een creatieve webdeveloper met focus op interactieve websites en animaties. 
+    Tijdens mijn opleiding aan Fontys werkte ik aan verschillende projecten waarin design en techniek samenkomen.</p>
   </div>
+</section>
 
-  <div class="grid-item">
-    <div class="grid-block">
-      <a href="amexio.html">
-        <img src="images/amexio_naam.png" alt="logo AmeXio">
-        <p>Afstudeerstage Amexio</p>
-      </a>
-    </div>
+<section id="klooigeld" class="section project">
+  <h2>Klooigeld</h2>
+  <div class="project-content">
+    <img src="images/Klooigeld-Icon.png" alt="Klooigeld project">
+    <p>Voor mijn specialisatie Smart Mobile werkte ik aan Klooigeld – een app die jongeren helpt bewuster met geld om te gaan.</p>
   </div>
+</section>
 
-  <div class="grid-item">
-    <div class="grid-block">
-      <a href="sprookjesboek.html">
-        <img src="images/livewallVoorkant.png" alt="Sprookjesboek">
-        <p>Livewall AI Project</p>
-      </a>
-    </div>
+<section id="amexio" class="section project">
+  <h2>Amexio</h2>
+  <div class="project-content">
+    <img src="images/amexio_naam.png" alt="Amexio project">
+    <p>Tijdens mijn afstudeerstage bij Amexio werkte ik aan UX en webontwikkeling.</p>
   </div>
-</div>
-    </div>
+</section>
 
-<!---Contact informatie-->
-<div id="foot" class="socials">  
-    <h2>Contact informatie</h2> 
-    <a href="mailto: info@sanjazagers.com" >Verzend een Email</a>
-    <p><a href="https://www.linkedin.com/in/sanjazagers">Of stuur een berichtje op LinkedIn</a></p>
-   <div class="links-align">
-    <div class="social-links">
-        <a href="https://www.linkedin.com/in/sanjazagers/" 
-            target=”_blank”>  <img src="images/LinkedIn_icon.png" alt="logo LinkedIn">  </a>
-            <a href="https://github.com/SanjaZagers" 
-            target=”_blank”> <img src="images/github_icon.png" alt="logo Github"> </a>
-            <a href="images/CV_Sanja_2023.pdf" 
-            target=”_blank”> <img src="images/cvPink.png" alt="logo CV"> </a>
-      </div>
-    </div> 
-</div>
+<section id="sprookjesboek" class="section project">
+  <h2>Sprookjesboek</h2>
+  <div class="project-content">
+    <img src="images/livewallVoorkant.png" alt="Sprookjesboek project">
+    <p>Livewall AI-project: verhalen en illustraties kwamen tot leven met kunstmatige intelligentie.</p>
+  </div>
+</section>
 
-<footer>Copyright 2025 <img src="images/copyright_logo.png" alt="copyright"> </footer>
+<section id="contact" class="section contact">
+  <h2>Contact</h2>
+  <p>Stuur een bericht via <a href="mailto:info@sanjazagers.com">info@sanjazagers.com</a></p>
+  <div class="social-links">
+    <a href="https://www.linkedin.com/in/sanjazagers/" target="_blank">LinkedIn</a>
+    <a href="https://github.com/SanjaZagers" target="_blank">GitHub</a>
+  </div>
+</section>
 
-  <!-- Scripts -->
-  <script src="./js/gsap.min.js"></script>
-  <script src="./js/Flip.min.js"></script>
-  <script src="./js/main.js"></script>
-    
+<footer>
+  <p>&copy; 2025 Sanja Zagers</p>
+</footer>
+
+<script src="./js/gsap.min.js"></script>
+<script src="./js/ScrollTrigger.min.js"></script>
+<script src="./js/script.js"></script>
+
 </body>
 </html>
