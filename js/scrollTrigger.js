@@ -10,12 +10,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 trigger: section,
                 start: "top 80%",
                 toggleActions: "play none none reverse",
-                markers: true
             },
             y: 100,
             opacity: 0,
             duration: 1.2,
-            ease: "power2.out"
+            ease: "power2.out",
+            color: '#fffdf6',
         });
     });
 });
@@ -34,11 +34,12 @@ gsap.utils.toArray(".project-content img").forEach(img => {
 });
 
 window.addEventListener("load", () => {
-    gsap.from(".hero", { opacity: 0, duration: 1.2, ease: "power2.out" });
-});
-
-window.addEventListener("load", () => {
-    gsap.from(".hero", { opacity: 0, duration: 1.2, ease: "power2.out" });
+    gsap.from(".hero", {
+        opacity: 0,
+        duration: 1.2,
+        color: '#fffdf6',
+        ease: "power2.out"
+    });
 });
 
 

@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
 :root {
     --mainColorGrey: #30343F;
     --mainColor-Lightpink: #FFD9DA;
@@ -7,16 +10,25 @@
     --mainColor-black: #1B2021;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
+a {
+    color: var(--mainColor-white);
+    text-decoration: none;
+}
+
 body {
-    background-color: var(--mainColor-black);
+    background: linear-gradient(180deg,
+            #1B2021 0%,
+            #1B2021 30%,
+            #89023E 50%,
+            #1B2021 70%,
+            #1B2021 100%);
+
     color: var(--mainColor-white);
     font-family: 'Poppins', sans-serif;
     margin: 0;
@@ -44,6 +56,8 @@ li {
 li a {
     position: relative;
     font-weight: 100;
+    color: var(--mainColor-white);
+    text-decoration: none;
 }
 
 li a::after {
@@ -121,7 +135,7 @@ nav img {
     justify-content: center;
     align-items: center;
     text-align: center;
-    background: linear-gradient(180deg, #1B2021 0%, #30343F 100%);
+    /* background: linear-gradient(180deg, #1B2021 0%, #30343F 100%); */
     color: var(--mainColor-white);
     overflow: hidden;
     position: relative;
@@ -134,12 +148,63 @@ nav img {
     letter-spacing: -2px;
     opacity: 0;
     transform: translateY(40px);
+    color: var(--mainColor-white)
 }
 
 .hero p {
     font-size: 1.5rem;
     opacity: 0;
     transform: translateY(40px);
+}
+
+.about-info {
+    /* background: linear-gradient(180deg, #2a2d36 0%, #1B2021 100%); */
+    padding: 6rem 10%;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-info h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--mainColor-Lightpink);
+    letter-spacing: 1px;
+}
+
+.about-info .content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.about-info img {
+    width: 280px;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 20px rgba(234, 99, 140, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.about-info img:hover {
+    transform: scale(1.05);
+}
+
+.about-info p {
+    flex: 1;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--mainColor-white);
+    max-width: 500px;
 }
 
 .section {
@@ -175,6 +240,28 @@ nav img {
     border-radius: 10px;
 }
 
+.social-links {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.25rem;
+    cursor: pointer;
+    margin: 5%;
+    color: var(--mainColor-white);
+}
+
+.social-links img {
+    max-width: 1.825rem;
+    filter: grayscale(10);
+    margin: 5%;
+}
+
+
+.social-links img:hover {
+    filter: grayscale(0);
+}
+
+
 @media(max-width:900px) {
     .project-content {
         flex-direction: column;
@@ -182,6 +269,23 @@ nav img {
 
     .project-content img {
         max-width: 100%;
+    }
+}
+
+/* Responsieve opmaak */
+@media (max-width: 900px) {
+    .about-info .content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-info img {
+        margin-bottom: 2rem;
+    }
+
+    .about-info p {
+        text-align: center;
+        max-width: 90%;
     }
 }
 
