@@ -15,36 +15,14 @@ document.addEventListener("DOMContentLoaded", () => {
     );
 });
 
-// gsap.registerPlugin(ScrollTrigger);
-
-// gsap.from(".hero h1", { y: 50, opacity: 0, duration: 1 });
-// gsap.from(".hero p", { y: 50, opacity: 0, duration: 1, delay: 0.3 });
-
-// gsap.utils.toArray(".section").forEach(section => {
-//     gsap.from(section, {
-//         scrollTrigger: {
-//             trigger: section,
-//             start: "top 80%",
-//             toggleActions: "play none none reverse"
-//         },
-//         y: 100,
-//         opacity: 0,
-//         duration: 1.2,
-//         ease: "power2.out"
-//     });
-// });
+window.addEventListener("load", () => {
+    const tl = gsap.timeline({ defaults: { duration: 1, ease: "power3.out" } });
+    tl.to(".hero h1", { y: 0, opacity: 1 })
+        .to(".hero p", { y: 0, opacity: 1 }, "-=0.5");
+});
 
 
-// gsap.utils.toArray(".project-content img").forEach(img => {
-//     gsap.to(img, {
-//         yPercent: -10,
-//         scrollTrigger: {
-//             trigger: img,
-//             start: "top bottom",
-//             end: "bottom top",
-//             scrub: true
-//         }
-//     });
-// });
+console.log("gsap:", typeof gsap, "gsap.version:", gsap && gsap.version);
+console.log("gsap.plugins.ScrollTrigger:", !!(gsap && gsap.plugins && gsap.plugins.ScrollTrigger));
+console.log("global ScrollTrigger:", typeof ScrollTrigger);
 
-console.log(gsap.utils.toArray(".section"));

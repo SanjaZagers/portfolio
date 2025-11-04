@@ -9,10 +9,18 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
-a {
-    text-decoration: none;
-    background-color: transparent;
-    color: var(--mainColor-black);
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--mainColor-black);
+    color: var(--mainColor-white);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    scroll-behavior: smooth;
 }
 
 /* Header */
@@ -67,6 +75,7 @@ li a:hover::after {
     top: 0;
     position: fixed;
     z-index: 999;
+    background-color: var(--mainColor-black);
 }
 
 .nav-menu {
@@ -105,34 +114,45 @@ nav img {
     left: 1.25rem;
 }
 
-body {
-    margin: 0;
-    font-family: 'Poppins', sans-serif;
-    scroll-behavior: smooth;
-    background-color: #1B2021;
-    color: #fff;
-}
-
-section {
-    padding: 8% 5%;
-    min-height: 100vh;
+.hero {
+    height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
-}
-
-.hero {
-    background: linear-gradient(135deg, #FFCAD5 0%, #EA638C 100%);
+    align-items: center;
     text-align: center;
+    background: linear-gradient(180deg, #1B2021 0%, #30343F 100%);
+    color: var(--mainColor-white);
+    overflow: hidden;
+    position: relative;
 }
 
 .hero h1 {
     font-size: 4rem;
     margin-bottom: 1rem;
+    font-family: 'Bodoni Moda', serif;
+    letter-spacing: -2px;
+    opacity: 0;
+    transform: translateY(40px);
 }
 
 .hero p {
     font-size: 1.5rem;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+.section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 10%;
+    transition: background-color 1s ease, color 1s ease;
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
 }
 
 .section h2 {
@@ -188,4 +208,8 @@ section {
     border: solid #FFCAD5;
     background-color: transparent;
     z-index: 1001;
+}
+
+html {
+    scroll-behavior: smooth;
 }
