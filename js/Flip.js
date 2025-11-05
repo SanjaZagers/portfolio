@@ -1,23 +1,25 @@
 gsap.registerPlugin(Flip);
 
-let products = gsap.utils.toArray(".product");
+const products = gsap.utils.toArray(".product");
 let active = products[0];
 
-products.forEach(el => {
-    el.addEventListener("click", () => changeGrid(el));
-});
+products.forEach((el) => {
+    el.addEventListener("click", () => {
+        if (el === active) return;
 
-function changeGrid(el) {
-    if (el === active) return;
+        const state = Flip.getState(products);
 
-    let state = Flip.getState(products);
-    active.dataset.grid = el.dataset.grid;
-    el.dataset.grid = "img-1";
-    active = el;
+        const oldGrid = el.dataset.grid;
+        el.dataset.grid = active.dataset.grid;
+        active.dataset.grid = oldGrid;
 
-    Flip.from(state, {
-        duration: 0.3,
-        absolute: true,
-        ease: "power1.inOut"
+        active = el;
+
+        Flip.from(state, {
+            duration: 0.6,
+            ease: "power1.inOut",
+            absolute: true,
+            stagger: 0.05
+        });
     });
-}
+});

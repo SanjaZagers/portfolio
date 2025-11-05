@@ -25,4 +25,5 @@ window.addEventListener("load", () => {
 console.log("gsap:", typeof gsap, "gsap.version:", gsap && gsap.version);
 console.log("gsap.plugins.ScrollTrigger:", !!(gsap && gsap.plugins && gsap.plugins.ScrollTrigger));
 console.log("global ScrollTrigger:", typeof ScrollTrigger);
+console.log("global Flip:", typeof Flip);
 
