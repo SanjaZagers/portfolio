@@ -24,3 +24,22 @@ window.addEventListener("load", () => {
         });
     });
 });
+
+gsap.utils.toArray(".section h2").forEach(title => {
+    gsap.fromTo(
+        title,
+        { scale: 0.9, opacity: 0.5 },
+        {
+            scale: 1.3,
+            opacity: 1,
+            ease: "power2.out",
+            scrollTrigger: {
+                trigger: title,
+                start: "top 80%",
+                end: "top 20%",
+                scrub: true,
+                toggleActions: "play reverse play reverse",
+            },
+        }
+    );
+});
