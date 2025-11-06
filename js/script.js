@@ -21,6 +21,12 @@ window.addEventListener("load", () => {
         .to(".hero p", { y: 0, opacity: 1 }, "-=0.5");
 });
 
+document.querySelector('.scroll-arrow').addEventListener('click', (e) => {
+    e.preventDefault();
+    gsap.to(window, { duration: 0.1, scrollTo: "#about", ease: "power2.inOut" });
+});
+
+
 
 console.log("gsap:", typeof gsap, "gsap.version:", gsap && gsap.version);
 console.log("gsap.plugins.ScrollTrigger:", !!(gsap && gsap.plugins && gsap.plugins.ScrollTrigger));
