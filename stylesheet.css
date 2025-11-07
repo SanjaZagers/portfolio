@@ -322,7 +322,7 @@ nav img {
     }
 
     .tools img {
-        max-height: 50px;
+        max-height: 20px;
     }
 }
 
@@ -427,14 +427,14 @@ nav img {
 
 .social-links img {
     max-width: 1.825rem;
-    filter: grayscale(10);
+    /* filter: grayscale(10); */
     margin: 5%;
 }
 
 
-.social-links img:hover {
+/* .social-links img:hover {
     filter: grayscale(0);
-}
+} */
 
 
 @media(max-width:900px) {
@@ -472,6 +472,11 @@ nav img {
 
     .about-info .content {
         flex-direction: column;
+    }
+
+    .tools {
+        display: flex;
+        flex-direction: row;
     }
 }
 
