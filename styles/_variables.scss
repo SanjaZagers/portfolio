@@ -1,0 +1,21 @@
+$primaryGrey: #30343F;
+$primaryLightPink: #FFD9DA;
+$primaryDarkPink: #EA638C;
+$primaryRed: #89023E;
+$primaryWhite: #fffdf6;
+$primaryBlack: #1B2021;
+
+//text 
+$Title: 'Libre Bodoni', serif;
+$Text: 'Poppins', sans-serif;
+$TextColorBlack: #1B2021;
+$TextColorWhite: #fffdf6;
+
+//positioning
+@mixin FlexCenter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
