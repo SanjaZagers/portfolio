@@ -1,0 +1,29 @@
+{
+    "home": {
+        "title": "Sanja Zagers",
+        "description": "Web development student, hiker, world traveller, passionate Sims player"
+    },
+    "about": {
+        "title": "Over mij",
+        "text": "My name is Sanja Zagers. I am 30 years old, born and raised in Eindhoven, but I would like to see all corners of the earth. After completing my Associates Degree, I decided to continue studying for a bachelor's degree. In my spare time, I enjoy reading, going on long walks, and I have probably played The Sims for 10,000 hours."
+    },
+    "projects": {
+        "klooigeld": {
+            "title": "Klooigeld",
+            "description": "For my specialisation, I chose Smart Mobile. For this, I worked with my project group on developing an application for Fontys students. They set up Klooigeld, a concept that makes young people more aware of the consequences of finances."
+        },
+        "amexio": {
+            "title": "Amexio",
+            "description": "For my Associates Degree graduation project, I completed an internship at AmeXio Group Eindhoven. During this internship, I specialised in the Adobe Experience Manager CMS system and conducted research into the development of Single Page Applications using React."
+        },
+        "sprookjesboek": {
+            "title": "Sprookjesboek",
+            "description": "I created a project for LiveWall. We are making a story generator for children. The stories and illustrations are AI-generated with ChatGPT. Website users could indicate their preferences, which were then applied to the story."
+        }
+    },
+    "contact": {
+        "title": "Contact Information",
+        "email": "Send an Email",
+        "linkedin": "Or send a message on LinkedIn"
+    }
+}
