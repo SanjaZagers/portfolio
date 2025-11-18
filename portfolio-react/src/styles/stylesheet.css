@@ -130,7 +130,23 @@ nav img {
     position: static;
 }
 
-.hero {
+.language-switcher button {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 0.8rem;
+}
+
+.language-switcher button:hover {
+    background: white;
+    color: black;
+}
+
+.hero,
+.home {
     height: 100vh;
     display: flex;
     flex-direction: column;

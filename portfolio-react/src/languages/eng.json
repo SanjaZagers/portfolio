@@ -4,7 +4,7 @@
         "description": "Web development student, hiker, world traveller, passionate Sims player"
     },
     "about": {
-        "title": "Over mij",
+        "title": "About Me",
         "text": "My name is Sanja Zagers. I am 30 years old, born and raised in Eindhoven, but I would like to see all corners of the earth. After completing my Associates Degree, I decided to continue studying for a bachelor's degree. In my spare time, I enjoy reading, going on long walks, and I have probably played The Sims for 10,000 hours."
     },
     "projects": {
@@ -19,6 +19,9 @@
         "sprookjesboek": {
             "title": "Sprookjesboek",
             "description": "I created a project for LiveWall. We are making a story generator for children. The stories and illustrations are AI-generated with ChatGPT. Website users could indicate their preferences, which were then applied to the story."
+        },
+        "gereedschap": {
+            "title": "Tools"
         }
     },
     "contact": {

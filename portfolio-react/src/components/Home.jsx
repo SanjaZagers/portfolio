@@ -1,13 +1,11 @@
 import { useTranslation } from "react-i18next";
 import "../languages/language";
-import LanguageSwitcher from "../components/LanguageSwitch";
 
 
 export default function Home() {
     const { t } = useTranslation();
     return (
         <><div>
-            <LanguageSwitcher />
             <section id="home" className="hero">
                 <h1>{t("home.title")}</h1>
                 <p>{t("home.description")}</p>
@@ -54,8 +52,8 @@ export default function Home() {
                     <div className="description">
                         <p>{t("projects.klooigeld.description")}</p>
 
-                        <h4>Gereedschap</h4>
                         <div id="gereedschap" className="tools">
+                            <h4> {t("projects.gereedschap.title")}</h4>
                             <img src="/images/swift_logo.svg" alt="logo SWIFT" />
                             <img src="/images/firebase_logo.png" alt="logo Firebase" />
                             <img src="/images/Flutter_logo.svg.png" alt="logo Flutter" />
@@ -72,8 +70,9 @@ export default function Home() {
                     <div className="description">
                         <p>{t("projects.amexio.description")}</p>
 
-                        <h4>Gereedschap</h4>
+
                         <div id="gereedschap" className="tools">
+                            <h4> {t("projects.gereedschap.title")}</h4>
                             <img src="/images/aem_logo.jpeg" alt="logo Adobe Experience Manager" />
                             <img src="/images/React-icon.svg.png" alt="logo React" />
                         </div>
@@ -109,8 +108,8 @@ export default function Home() {
                     <div className="description">
                         <p>{t("projects.sprookjesboek.description")}</p>
 
-                        <h4>Gereedschap</h4>
                         <div id="gereedschap" className="tools">
+                            <h4> {t("projects.gereedschap.title")}</h4>
                             <img src="/images/Javascript_logo_2.png" alt="logo JavaScript" />
                             <img src="/images/openAI_logo_white.png" alt="logo OpenAI" />
                             <img src="/images/Figma-logo_svg.svg" alt="logo Figma" />

@@ -19,6 +19,9 @@
         "sprookjesboek": {
             "title": "Sprookjesboek",
             "description": "Ik heb een project gemaakt voor LiveWall. We maken een verhaaltjes generator voor kinderen. De verhaaltjes en de illustraties zijn AI gegenereerd met ChatGPT. De gebruiker van de website kon voorkeuren aangeven die vervolgens werden toegepast aan het verhaal."
+        },
+        "gereedschap": {
+            "title": "Gereedschap"
         }
     },
     "contact": {
