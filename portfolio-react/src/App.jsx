@@ -1,5 +1,4 @@
 import { useState } from 'react'
-// import '../src/styles/styles.scss'
 import '/src/styles/stylesheet.css'
 import Home from './components/Home';
 import Header from './components/Header';
@@ -15,9 +14,9 @@ function App() {
       className="App"
     >
       <CustomCursor></CustomCursor>
-      <ScrollTrigger></ScrollTrigger>
       <Header></Header>
       <Home></Home>
+      <ScrollTrigger> </ScrollTrigger>
     </div>
   )
 }

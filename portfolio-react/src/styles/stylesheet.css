@@ -145,8 +145,7 @@ nav img {
     color: black;
 }
 
-.hero,
-.home {
+.hero {
     height: 100vh;
     display: flex;
     flex-direction: column;
@@ -163,7 +162,7 @@ nav img {
     margin-bottom: 1rem;
     font-family: 'Libre Bodoni', serif;
     letter-spacing: -10px;
-    opacity: 0;
+    opacity: 1;
     transform: translateY(40px);
     color: var(--mainColor-white);
     text-shadow: 2px 2px #89023E;
@@ -173,7 +172,7 @@ nav img {
 .hero p {
     font-size: 1.5rem;
     font-weight: 200;
-    opacity: 0;
+    opacity: 1;
     transform: translateY(40px);
     font-family: 'Poppins', sans-serif;
 }
@@ -185,7 +184,8 @@ nav img {
     overflow: hidden;
 }
 
-.about-info h2 {
+.about-info h2,
+.about.title {
     font-family: 'Libre Bodoni', serif;
     font-size: 4rem;
     font-weight: 700;
@@ -208,7 +208,7 @@ nav img {
     font-weight: 200;
 }
 
-.about-info img {
+#about.image img {
     width: 280px;
     height: auto;
     border-radius: 50%;
@@ -217,7 +217,16 @@ nav img {
     transition: transform 0.3s ease;
 }
 
-.about-info img:hover {
+.about.image img {
+    width: 280px;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    /* box-shadow: 0 0 20px rgba(234, 99, 140, 0.4); */
+    transition: transform 0.3s ease;
+}
+
+#about.image img:hover {
     transform: scale(1.05);
 }
 
@@ -356,7 +365,7 @@ nav img {
 }
 
 .images {
-    position: absolute;
+    position: relative;
     top: 0;
     left: 0;
     width: 100%;
